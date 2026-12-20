@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ComfyUIのモデル置き場に使う外付けSSD 3選を比較｜速さ・容量・持ち運びやすさで選ぶ | ガジェットとAIの作業部屋</title>
+<meta name="description" content="ComfyUIのモデルで空き容量が減ってきた人に向けて、外付けSSD 3製品を読み出し速度・容量・接続のしやすさで比べます。設定でモデルの置き場所を変える方法にも触れます。">
+<meta name="p:domain_verify" content="0a6f9db165c1c5d03116e1bca5d7e55e">
+<meta name="google-site-verification" content="BjL0rzudWuBQgLP4SW9acv_Y-AKCizZgnX3PXQ5JxvQ">
+
+<meta property="og:type" content="article"><meta property="og:title" content="ComfyUIのモデル置き場に使う外付けSSD 3選を比較｜速さ・容量・持ち運びやすさで選ぶ">
+<meta property="og:description" content="ComfyUIのモデルで空き容量が減ってきた人に向けて、外付けSSD 3製品を読み出し速度・容量・接続のしやすさで比べます。設定でモデルの置き場所を変える方法にも触れます。"><meta property="og:url" content="https://www.gadgetailab.com/posts/comfyui-model-storage-external-ssd/">
+<meta property="og:image" content="https://www.gadgetailab.com/images/147.png">
+<link rel="canonical" href="https://www.gadgetailab.com/posts/comfyui-model-storage-external-ssd/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ComfyUIのモデル置き場に使う外付けSSD 3選を比較｜速さ・容量・持ち運びやすさで選ぶ", "datePublished": "2026-12-21T06:04:43+09:00", "dateModified": "2026-12-21T06:04:43+09:00", "author": {"@type": "Person", "name": "まっさん"}, "image": "https://www.gadgetailab.com/images/147.png", "url": "https://www.gadgetailab.com/posts/comfyui-model-storage-external-ssd/"}</script>
+
+<link rel="alternate" type="application/rss+xml" title="ガジェットとAIの作業部屋" href="https://www.gadgetailab.com/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  /* 作業部屋風（2026-10-19）。色はここの変数で決める */
+  :root { --bg:#f3ebdd; --card:#fffaf1; --txt:#3a2a1d; --sub:#8a7562; --line:#e4d6c1; --acc:#c0643b; --acc-dark:#8f4524; --leaf:#6e8b5b; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt);
+    font:16px/1.85 "Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Meiryo",sans-serif; }
+  a { color:var(--acc); }
+  .bar { height:10px; background:repeating-linear-gradient(90deg,#a9784f 0 18px,#b98a60 18px 36px,#9c6c45 36px 54px); }
+  header .in { max-width:1080px; margin:0 auto; padding:16px 20px; display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  .logo { display:flex; align-items:center; gap:12px; font-weight:700; font-size:19px; color:var(--txt); text-decoration:none; }
+  .ico { width:42px; height:42px; border-radius:50%; background:var(--acc); color:#fff; display:grid; place-items:center;
+    font-size:20px; box-shadow:0 3px 0 var(--acc-dark); flex:none; }
+  nav { margin-left:auto; display:flex; gap:6px; flex-wrap:wrap; }
+  nav a { padding:5px 14px; border-radius:999px; background:var(--card); border:1px solid var(--line); font-size:13px;
+    color:var(--sub); text-decoration:none; }
+  nav a:hover { color:var(--acc); border-color:var(--acc); }
+  main { max-width:1080px; margin:0 auto; padding:10px 20px 60px; }
+  .narrow { max-width:820px; margin:0 auto; }
+  .meta { color:var(--sub); font-size:13px; }
+
+  /* パンくずと「トップへ戻る」 */
+  .crumbs { font-size:13px; color:var(--sub); margin:6px 0 14px; }
+  .crumbs a { color:var(--sub); text-decoration:none; } .crumbs a:hover { color:var(--acc); }
+  .crumbs span { margin:0 6px; opacity:.6; }
+  .back { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin:34px 0 10px; }
+  .btn { display:inline-block; background:var(--acc); color:#fff; padding:9px 22px; border-radius:999px; font-weight:700;
+    text-decoration:none; box-shadow:0 3px 0 var(--acc-dark); }
+  .btn.sub { background:var(--card); color:var(--txt); border:1px solid var(--line); box-shadow:0 3px 0 var(--line); }
+
+  /* TOP の大きな1本 */
+  .welcome { display:grid; grid-template-columns:1fr 1.1fr; gap:24px; align-items:center; background:var(--card);
+    border:1px solid var(--line); border-radius:22px; padding:22px; box-shadow:0 6px 0 rgba(169,120,79,.18);
+    color:var(--txt); text-decoration:none; }
+  .welcome img { width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:16px; display:block; background:var(--line); }
+  .pin { display:inline-block; background:var(--leaf); color:#fff; font-size:12px; padding:3px 12px; border-radius:999px; }
+  .welcome h2 { font-size:23px; line-height:1.5; margin:10px 0 8px; } .welcome p { color:var(--sub); margin:0 0 14px; }
+  .about { display:flex; gap:14px; align-items:center; margin:26px 0 6px; padding:14px 18px; border:2px dashed var(--line);
+    border-radius:16px; color:var(--sub); font-size:14px; }
+  .about b { color:var(--txt); }
+  h2.sec { font-size:19px; margin:30px 0 14px; } h2.sec::before { content:"🛠"; margin-right:8px; }
+
+  /* 画像付きカードの並び（TOP・カテゴリ・関連記事で共通） */
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .acard { display:block; background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden;
+    color:var(--txt); text-decoration:none; transition:.18s; box-shadow:0 4px 0 rgba(169,120,79,.14); }
+  .acard:hover { transform:translateY(-3px) rotate(-.3deg); box-shadow:0 8px 0 rgba(169,120,79,.2); }
+  .acard .thumb { aspect-ratio:16/9; background:var(--line); }
+  .acard img { width:100%; height:100%; object-fit:cover; display:block; }
+  .acard .body { padding:12px 16px 16px; }
+  .label { font-size:11px; color:var(--acc); font-weight:700; }
+  .acard h3 { font-size:15px; line-height:1.55; margin:4px 0 6px; }
+  .acard .date { font-size:12px; color:var(--sub); margin:0; }
+
+  /* 固定ページ（運営者情報など）の囲み */
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 22px; margin-bottom:16px; }
+
+  /* 記事本文 */
+  article { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:26px 30px; box-shadow:0 6px 0 rgba(169,120,79,.14); }
+  article h1 { font-size:26px; line-height:1.5; margin:4px 0 8px; }
+  .pr { background:#fff3dc; border:1px solid #f0d29a; border-radius:10px; padding:8px 12px; font-size:14px; margin:0 0 16px; }
+  article h2 { border-left:6px solid var(--acc); background:linear-gradient(90deg,rgba(192,100,59,.08),transparent);
+    padding:6px 12px; border-radius:0 10px 10px 0; margin-top:38px; font-size:21px; }
+  article h3 { margin-top:28px; color:var(--acc-dark); }
+  article img { max-width:100%; height:auto; border-radius:12px; }
+  article table { border-collapse:collapse; width:100%; font-size:14px; display:block; overflow-x:auto; }
+  article th, article td { border:1px solid var(--line); padding:6px 8px; }
+  article th { background:#f7eedf; }
+  article a[rel~="sponsored"] { display:inline-block; background:var(--acc); color:#fff; padding:4px 12px; border-radius:999px;
+    text-decoration:none; font-size:14px; margin:2px 4px 2px 0; }
+  .pcard { display:flex; gap:16px; align-items:center; background:#fff; border:1px solid var(--line); border-radius:16px; padding:14px;
+    margin:18px 0; box-shadow:0 3px 0 rgba(169,120,79,.12); }
+  article .pcard a.pcard-img { flex:0 0 150px; display:block; background:none; padding:0; margin:0; border-radius:10px; }
+  .pcard-img img { width:150px; height:150px; object-fit:contain; border-radius:10px; background:#faf5ec; display:block; }
+  .pcard-body { flex:1; min-width:0; }
+  .pcard-name { font-weight:700; margin:0 0 6px; line-height:1.45; }
+  .pcard-meta { color:var(--sub); font-size:13px; margin:0 0 10px; }
+  .pcard-btns { margin:0; display:flex; gap:8px; flex-wrap:wrap; }
+  article a.pcard-btn { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:8px 18px;
+    border-radius:999px; color:#fff; text-decoration:none; font-size:15px; font-weight:700; margin:0; box-sizing:border-box; white-space:nowrap; }
+  article a.pcard-btn.rakuten { background:#bf0000; }
+  article a.pcard-btn.amazon { background:#ff9900; color:#111; }
+  .pcard-for { font-size:13px; color:var(--sub); margin:0 0 6px; }
+  /* 記事冒頭の「先に結論」（2026-10-31） */
+  .buybox { background:#fff8ec; border:2px solid #f0d9b5; border-radius:16px; padding:14px 16px; margin:18px 0 26px; }
+  .buybox-h { margin:0 0 8px; font-weight:700; color:var(--acc-dark); font-size:14px; }
+  .buybox-main { display:flex; gap:14px; align-items:center; }
+  article .buybox a.buybox-img { flex:0 0 120px; display:block; background:none; padding:0; margin:0; }
+  .buybox-img img { width:120px; height:120px; object-fit:contain; border-radius:10px; background:#fff; display:block; }
+  .buybox-body { flex:1; min-width:0; }
+  .buybox-lead { margin:0; font-size:13px; color:var(--sub); }
+  .buybox-name { margin:2px 0 4px; font-weight:700; font-size:18px; line-height:1.4; }
+  .buybox-why { margin:0 0 10px; font-size:14px; }
+  .buybox-alts { list-style:none; margin:12px 0 0; padding:10px 0 0; border-top:1px dashed #e6cfa8; }
+  .buybox-alts li { display:flex; align-items:center; gap:8px; margin:6px 0; font-size:14px; }
+  .buybox-label { color:var(--sub); white-space:nowrap; }
+  .buybox-alts b { flex:1; min-width:0; }
+  article a.tbtn { display:inline-flex; align-items:center; min-height:36px; padding:4px 14px; border-radius:999px; background:#bf0000;
+    color:#fff; font-size:13px; font-weight:700; text-decoration:none; margin:0; white-space:nowrap; }
+  /* 比較表: スマホでは横スクロール。左端の列は固定、結論の商品の行に色 */
+  .tbl { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:14px 0; }
+  /* border-collapse:collapse だと固定した左列の境界線が横スクロールで流れるので、separate にして線をセルごとに持たせる */
+  article .tbl table { display:table; width:auto; min-width:100%; overflow:visible; border-collapse:separate; border-spacing:0; }
+  article .tbl th, article .tbl td { border-width:0 1px 1px 0; }
+  article .tbl tr > :first-child { border-left-width:1px; }
+  article .tbl thead th { border-top-width:1px; }
+  .tbl th, .tbl td { min-width:7em; vertical-align:top; }
+  .tbl tr > :first-child { position:sticky; left:0; background:#fff; z-index:1; }
+  .tbl tr > th:first-child { background:#f7eedf; }
+  .tbl tr.pick td, .tbl tr.pick > :first-child { background:#fff4e0; }
+  .badge { display:inline-block; background:var(--acc); color:#fff; font-size:11px; font-weight:700; border-radius:6px; padding:1px 6px; margin:0 4px 2px 0; }
+  .fig { margin:24px 0; } .fig img { width:100%; height:auto; border-radius:14px; display:block; box-shadow:0 4px 14px rgba(0,0,0,.08); }
+  .fig.photo img { max-height:640px; width:auto; max-width:100%; margin:0 auto; } .fig figcaption { margin-top:8px; font-size:13px; color:#7a6a58; text-align:center; }
+
+  footer { text-align:center; color:var(--sub); font-size:13px; padding:26px 20px; border-top:1px solid var(--line); margin-top:20px; }
+  footer a { color:var(--sub); margin:0 6px; }
+
+  @media (max-width:820px) { .welcome { grid-template-columns:1fr; } .grid { grid-template-columns:1fr 1fr; } article { padding:20px 18px; } }
+  @media (max-width:600px) { .pcard { flex-direction:column; align-items:stretch; } article .pcard a.pcard-img { flex:none; }
+    .pcard-img img { width:100%; height:200px; }
+    .pcard-btns a.pcard-btn { flex:1; padding:8px 10px; font-size:14px; }
+    .buybox-main { flex-direction:column; align-items:stretch; } article .buybox a.buybox-img { flex:none; align-self:center; } }
+  @media (max-width:520px) { .grid { grid-template-columns:1fr; } nav { margin-left:0; } .welcome h2 { font-size:20px; } article h1 { font-size:22px; } }
+</style>
+</head>
+<body>
+<div class="bar"></div>
+<header><div class="in">
+  <a class="logo" href="https://www.gadgetailab.com/"><span class="ico">🔧</span>ガジェットとAIの作業部屋</a>
+  <nav><a href="https://www.gadgetailab.com/category/gadget/">ガジェット・スマートホーム</a><a href="https://www.gadgetailab.com/category/ai-tools/">AI活用・副業ツール</a><a href="https://www.gadgetailab.com/category/genba/">現場の暮らし・仕事道具</a><a href="https://www.gadgetailab.com/about/">運営者情報</a></nav>
+</div></header>
+<main>
+
+<div class="narrow">
+<div class="crumbs"><a href="https://www.gadgetailab.com/">トップ</a><span>›</span><a href="https://www.gadgetailab.com/category/ai-tools/">AI活用・副業ツール</a><span>›</span>この記事</div>
+<article>
+  <h1>ComfyUIのモデル置き場に使う外付けSSD 3選を比較｜速さ・容量・持ち運びやすさで選ぶ</h1>
+  <div class="meta">公開 2026-12-21 · 更新 2026-12-21 · AI活用・副業ツール</div>
+  <p><img src="https://www.gadgetailab.com/images/147.png" alt="ComfyUIのモデル置き場に使う外付けSSD 3選を比較｜速さ・容量・持ち運びやすさで選ぶ"></p>
+  <p>※本記事はアフィリエイト広告を含みます</p>
+<div class="buybox"><p class="buybox-h">先に結論</p><div class="buybox-main"><a class="buybox-img" href="https://af.moshimo.com/af/c/click?a_id=5805145&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Ffanxiang-official%2Fps2000w-1tb%2F" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/top/rakuten/comfyui-model-storage-external-ssd"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fanxiang-official/cabinet/13817330/ps2000w.jpg?_ex=400x400" alt="Fanxiang 外付けSSD Gen2x2" width="120" height="120" loading="lazy"></a><div class="buybox-body"><p class="buybox-lead">迷ったらこれ</p><p class="buybox-name">Fanxiang 外付けSSD Gen2x2</p><p class="buybox-why">Gen2x2端子があれば大容量を高速に使える</p><p class="pcard-btns"><a class="pcard-btn rakuten" href="https://af.moshimo.com/af/c/click?a_id=5805145&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Ffanxiang-official%2Fps2000w-1tb%2F" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/top/rakuten/comfyui-model-storage-external-ssd">楽天で見る</a><a class="pcard-btn amazon" href="https://af.moshimo.com/af/c/click?a_id=5805147&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DFanxiang%2B%25E3%2583%259D%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%2596%25E3%2583%25ABSSD%2BGen2x2" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/top/amazon/comfyui-model-storage-external-ssd">Amazonで探す</a></p></div></div><ul class="buybox-alts"><li><span class="buybox-label">費用を抑えるなら</span><b>Fanxiang スティックSSD Gen2</b><a class="tbtn" href="https://af.moshimo.com/af/c/click?a_id=5805145&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Ffanxiang-official%2Fff952-1tb%2F" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/alt/rakuten/comfyui-model-storage-external-ssd">楽天</a></li><li><span class="buybox-label">持ち運び重視なら</span><b>Transcend ESD310C 256GB</b><a class="tbtn" href="https://af.moshimo.com/af/c/click?a_id=5805145&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Fesupply%2Fts256gesd310c%2F" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/alt/rakuten/comfyui-model-storage-external-ssd">楽天</a></li></ul></div>
+
+<h2>ComfyUIのモデルで空き容量が減ってきたら</h2>
+<p>ローカルで画像生成を始めると、まず困るのがモデルの置き場所です。ComfyUIで使うチェックポイント（画像生成の元になる学習済みモデル）は、1つで数GBあるものが珍しくありません。LoRA（追加学習の小さなファイル）やアップスケーラーも増えていくので、気づくとCドライブが圧迫されています。</p>
+<figure class="fig"><img src="https://www.gadgetailab.com/images/147_1.png" alt="" loading="lazy"></figure>
+
+<p>私も AMD の GPU を積んだ Windows 11 のデスクトップで ComfyUI を動かして画像生成をしています。この記事では、モデルの置き場所の候補になる外付けSSDを3つ比べます。紹介する商品のうち私が実際に使っている物はないので、仕様とレビューをもとに整理しています。</p>
+<h2>選び方の要点</h2>
+<h3>1. 読み出し速度は「モデルの読み込み時間」に効く</h3>
+<p>外付けSSDの速さが効くのは、主にモデルを読み込むときです。読み込みが終わったあとの生成速度は、GPUの性能で決まる部分が大きくなります。モデルを頻繁に切り替える人ほど、読み出し速度（データを読む速さ）を重視すると待ち時間が短くなります。</p>
+<h3>2. 接続規格はPC側と揃える</h3>
+<p>USBの規格は名前がややこしいので、ポイントだけ押さえます。「USB 3.2 Gen2」は10Gbps、「USB 3.2 Gen2x2」は20Gbpsの規格です。Gen2x2のSSDを買っても、PC側のUSB端子が対応していなければGen2相当の速さに落ちます。購入前に、マザーボードやPCの仕様表でUSB端子の規格を確認しておくと安心です。</p>
+<h3>3. 容量は「今のモデルフォルダ×2」を目安に</h3>
+<p>モデルは試すうちに増えていきます。今のmodelsフォルダの容量を見て、その倍くらいを目安にすると買い直しを減らせます。チェックポイントを何種類も使う人は、1TB以上を候補にするとよいでしょう。</p>
+<h3>4. 置き場所はComfyUIの設定で変えられる</h3>
+<p>ComfyUIには、モデルの読み込み先を追加できる <code>extra_model_paths.yaml</code> という設定ファイルがあります。ここに外付けSSDのフォルダを書けば、本体のフォルダを動かさずにモデルを外に置けます。ドライブ文字が変わると読み込めなくなるので、Windowsの「ディスクの管理」でドライブ文字を固定しておくと扱いやすくなります。</p>
+<h2>各商品の紹介</h2>
+<h3>Fanxiang 外付けSSD（USB 3.2 Gen2x2）</h3>
+<p>仕様上は読み出し2050MB/s、書き込み1800MB/sの高速タイプです。容量は500GBから4TBまで選べ、5年保証が付いています。楽天での価格は執筆時点で46,980円（容量によって変わります）、評価は4.44（95件）です。</p>
+<p><strong>向いている人</strong>: Gen2x2対応のUSB端子があるPCで、大きなモデルを何度も切り替えて使う人。2TBや4TBを選べば、モデルや生成画像をまとめて置けます。</p>
+<p><strong>注意点</strong>: 速さを活かすには、PC側がUSB 3.2 Gen2x2に対応している必要があります。対応していない端子につなぐと、10Gbps相当の速さで動きます。速さを活かせない環境なら、下で紹介する Gen2 のスティック型の方がコスパが良くなります。</p>
+<div class="pcard"><a class="pcard-img" href="https://af.moshimo.com/af/c/click?a_id=5805145&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Ffanxiang-official%2Fps2000w-1tb%2F" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/card/rakuten/comfyui-model-storage-external-ssd"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fanxiang-official/cabinet/13817330/ps2000w.jpg?_ex=400x400" alt="Fanxiang 外付けSSD Gen2x2" loading="lazy"></a><div class="pcard-body"><p class="pcard-name">Fanxiang 外付けSSD Gen2x2</p><p class="pcard-for">こんな人に：Gen2x2端子のPCでモデルをよく切り替える人</p><p class="pcard-meta">46,980円（執筆時点） · ★4.4（95件） · Fanxiang Japan楽天市場店</p><p class="pcard-btns"><a class="pcard-btn rakuten" href="https://af.moshimo.com/af/c/click?a_id=5805145&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Ffanxiang-official%2Fps2000w-1tb%2F" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/card/rakuten/comfyui-model-storage-external-ssd">楽天で見る</a><a class="pcard-btn amazon" href="https://af.moshimo.com/af/c/click?a_id=5805147&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DFanxiang%2B%25E3%2583%259D%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%2596%25E3%2583%25ABSSD%2BGen2x2" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/card/amazon/comfyui-model-storage-external-ssd">Amazonで探す</a></p></div></div>
+
+<h3>Transcend ESD310C 256GB（スティック型）</h3>
+<p>USBメモリのような形のスティック型SSDで、USB-AとUSB-Cの両方の端子を持つデュアルコネクタ仕様です。端子を差し替えるだけで、デスクトップとノートPCの両方に挿せます。執筆時点の価格は20,800円、評価は4.86（77件）と、3つの中で評価が高めです。</p>
+<p><strong>向いている人</strong>: ケーブルを持ち歩きたくない人や、よく使うモデルや作業データを持ち運びたい人。ノートPCとデスクトップを行き来する使い方に合います。</p>
+<p><strong>注意点</strong>: 容量が256GBなので、チェックポイントを何十個も置く用途には足りなくなりがちです。容量あたりの価格も3つの中では高めです。公称の転送速度は今回の商品データに無いため、購入前に商品ページで確認してください。</p>
+<div class="pcard"><a class="pcard-img" href="https://af.moshimo.com/af/c/click?a_id=5805145&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Fesupply%2Fts256gesd310c%2F" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/card/rakuten/comfyui-model-storage-external-ssd"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/esupply/cabinet/bnr/toppa/r1_ts256gesd310c_1.jpg?_ex=400x400" alt="Transcend ESD310C 256GB" loading="lazy"></a><div class="pcard-body"><p class="pcard-name">Transcend ESD310C 256GB</p><p class="pcard-for">こんな人に：ノートとデスクトップを行き来して持ち運ぶ人</p><p class="pcard-meta">20,800円（執筆時点） · ★4.9（77件） · イーサプライ 楽天市場店</p><p class="pcard-btns"><a class="pcard-btn rakuten" href="https://af.moshimo.com/af/c/click?a_id=5805145&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Fesupply%2Fts256gesd310c%2F" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/card/rakuten/comfyui-model-storage-external-ssd">楽天で見る</a><a class="pcard-btn amazon" href="https://af.moshimo.com/af/c/click?a_id=5805147&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DTranscend%2BESD310C%2B256GB" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/card/amazon/comfyui-model-storage-external-ssd">Amazonで探す</a></p></div></div>
+
+<h3>Fanxiang スティックSSD（USB 3.2 Gen2）</h3>
+<p>仕様上は読み出し1050MB/s、書き込み950MB/sで、USB 3.2 Gen2（10Gbps）に対応したスティック型です。USB-AとUSB-Cの両方に対応し、容量は512GBと1TBから選べます。5年保証付きで、執筆時点の価格は13,990円から、評価は4.34（64件）です。</p>
+<p><strong>向いている人</strong>: PCのUSB端子がGen2までの人や、費用を抑えてモデルの置き場を確保したい人。10Gbpsの端子があれば、公称に近い速さで使える計算です。</p>
+<p><strong>注意点</strong>: 1TBが上限なので、モデルをたくさん集める人は早めに埋まる可能性があります。スティック型は本体が小さいぶん、PCの背面に挿すと隣の端子と干渉することがあるので、挿す場所を確認しておくとよいでしょう。</p>
+<div class="pcard"><a class="pcard-img" href="https://af.moshimo.com/af/c/click?a_id=5805145&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Ffanxiang-official%2Fff952-1tb%2F" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/card/rakuten/comfyui-model-storage-external-ssd"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/fanxiang-official/cabinet/11216452/541234.jpg?_ex=400x400" alt="Fanxiang スティックSSD Gen2" loading="lazy"></a><div class="pcard-body"><p class="pcard-name">Fanxiang スティックSSD Gen2</p><p class="pcard-for">こんな人に：費用を抑えてモデルの置き場を確保したい人</p><p class="pcard-meta">13,990円（執筆時点） · ★4.3（64件） · Fanxiang Japan楽天市場店</p><p class="pcard-btns"><a class="pcard-btn rakuten" href="https://af.moshimo.com/af/c/click?a_id=5805145&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Ffanxiang-official%2Fff952-1tb%2F" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/card/rakuten/comfyui-model-storage-external-ssd">楽天で見る</a><a class="pcard-btn amazon" href="https://af.moshimo.com/af/c/click?a_id=5805147&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DFanxiang%2B%25E3%2582%25B9%25E3%2583%2586%25E3%2582%25A3%25E3%2583%2583%25E3%2582%25AFSSD%2BUSB3.2%2BGen2%2B1TB" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/card/amazon/comfyui-model-storage-external-ssd">Amazonで探す</a></p></div></div>
+
+<h2>比較表</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>商品</th>
+<th>接続規格</th>
+<th>読み出し / 書き込み（公称）</th>
+<th>容量</th>
+<th>価格（執筆時点）</th>
+<th>保証</th>
+<th>購入</th>
+</tr>
+</thead>
+<tbody>
+<tr class="pick">
+<td><span class="badge">おすすめ</span>Fanxiang 外付けSSD Gen2x2</td>
+<td>USB 3.2 Gen2x2（20Gbps）</td>
+<td>2050 / 1800MB/s</td>
+<td>500GB〜4TB</td>
+<td>46,980円</td>
+<td>5年</td>
+<td><a class="tbtn" href="https://af.moshimo.com/af/c/click?a_id=5805145&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Ffanxiang-official%2Fps2000w-1tb%2F" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/table/rakuten/comfyui-model-storage-external-ssd">楽天</a></td>
+</tr>
+<tr>
+<td>Transcend ESD310C 256GB</td>
+<td>USB-A / USB-C 両対応</td>
+<td>商品ページで確認</td>
+<td>256GB</td>
+<td>20,800円</td>
+<td>商品ページで確認</td>
+<td><a class="tbtn" href="https://af.moshimo.com/af/c/click?a_id=5805145&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Fesupply%2Fts256gesd310c%2F" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/table/rakuten/comfyui-model-storage-external-ssd">楽天</a></td>
+</tr>
+<tr>
+<td>Fanxiang スティックSSD Gen2</td>
+<td>USB 3.2 Gen2（10Gbps）</td>
+<td>1050 / 950MB/s</td>
+<td>512GB / 1TB</td>
+<td>13,990円〜</td>
+<td>5年</td>
+<td><a class="tbtn" href="https://af.moshimo.com/af/c/click?a_id=5805145&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Ffanxiang-official%2Fff952-1tb%2F" rel="sponsored nofollow noopener" target="_blank" data-goatcounter-click="aff/table/rakuten/comfyui-model-storage-external-ssd">楽天</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>価格は容量や時期によって変わるため、購入時に各ショップで確認してください。</p>
+<figure class="fig"><img src="https://www.gadgetailab.com/images/147_2.png" alt="" loading="lazy"></figure>
+
+<h2>まとめ</h2>
+<p>ComfyUIのモデル置き場として外付けSSDを選ぶときは、「PCのUSB端子の規格」と「必要な容量」の2点を先に確認するのが近道です。Gen2x2対応のUSB端子があり大容量が欲しい人は、Fanxiang の Gen2x2 モデルが候補です。費用を抑えたい人は Fanxiang のスティック型 Gen2、持ち運びを重視する人は Transcend ESD310C が合います。</p>
+<p>買ったあとは、<code>extra_model_paths.yaml</code> で読み込み先を追加し、ドライブ文字を固定しておくと安心です。Cドライブに余裕ができると、新しいモデルを試すハードルも下がります。</p>
+</article>
+<div class="back">
+  <a class="btn sub" href="https://www.gadgetailab.com/category/ai-tools/">AI活用・副業ツールの記事一覧</a>
+  <a class="btn" href="https://www.gadgetailab.com/">← トップへ戻る</a>
+</div>
+</div>
+
+<h2 class="sec">関連記事</h2>
+<div class="grid"><a class="acard" href="https://www.gadgetailab.com/posts/portable-laptop-stand-4-picks/">
+  <div class="thumb"><img src="https://www.gadgetailab.com/images/145.png" alt="" loading="lazy"></div>
+  <div class="body"><span class="label">AI活用・副業ツール</span>
+    <h3>持ち運べるノートPCスタンド4選｜現場と事務所の作業用</h3><p class="date">2026.12.18</p></div>
+</a><a class="acard" href="https://www.gadgetailab.com/posts/casebycase-pd-100w-cable-compare/">
+  <div class="thumb"><img src="https://www.gadgetailab.com/images/141.png" alt="" loading="lazy"></div>
+  <div class="body"><span class="label">AI活用・副業ツール</span>
+    <h3>ケースbyケースの急速PD 15-100W充電ケーブルを他の4本と比べる｜端子・W数・長さの違いと選び方</h3><p class="date">2026.12.17</p></div>
+</a><a class="acard" href="https://www.gadgetailab.com/posts/ainote2-vs-plaud-note-meeting-minutes/">
+  <div class="thumb"><img src="https://www.gadgetailab.com/images/137.png" alt="" loading="lazy"></div>
+  <div class="body"><span class="label">AI活用・副業ツール</span>
+    <h3>AINOTE2とPLAUD NOTE比較｜会議の議事録をAIで減らすならどっち？</h3><p class="date">2026.12.14</p></div>
+</a></div>
+
+</main>
+<footer>
+  <a href="https://www.gadgetailab.com/">トップ</a><a href="https://www.gadgetailab.com/about/">運営者情報</a><a href="https://www.gadgetailab.com/disclaimer/">免責事項</a><a href="https://www.gadgetailab.com/privacy/">プライバシーポリシー</a><a href="https://www.gadgetailab.com/feed.xml">RSS</a>
+  <div>© 2026 まっさん — 当サイトはアフィリエイト広告を利用しています</div>
+</footer>
+<script data-goatcounter="https://massan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
